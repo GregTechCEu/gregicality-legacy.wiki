@@ -3,7 +3,7 @@ This mod adds expands on the amount of machines in Gregtech and adds large varia
 Most machines can be accessed using `mods.gregtech.recipe.RecipeMap.findByName()`.
 
 Here are the recipe maps that this mod registers:
-`* cluster_mill
+* cluster_mill
 * assembly_line
 * mass_fab
 * replicator
@@ -20,4 +20,4 @@ Here are the recipe maps that this mod registers:
 * simple_ore_washer
 * nuclear_reactor
 * decay_chamber
-* nuclear_breeder`
+* nuclear_breeder
