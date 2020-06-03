@@ -20,5 +20,4 @@ Here are the recipe maps that this mod registers:
 * simple_ore_washer
 * nuclear_reactor
 * decay_chamber
-* nuclear_breeder
-`
+* nuclear_breeder`
