@@ -1,3 +1,24 @@
 This mod adds expands on the amount of machines in Gregtech and adds large variants of the others. Almost all of the machines added by this mod can be used in Crafttweaker recipes. For basic GTCE Crafttweaker syntax please see [this](https://docs.blamejared.com/1.12/en/Mods/GregTechCE/GregTechCE) link.
 
 Most machines can be accessed using `mods.gregtech.recipe.RecipeMap.findByName()`.
+
+Here are the recipe maps that this mod registers:
+`* cluster_mill
+* assembly_line
+* mass_fab
+* replicator
+* cracker_unit
+* circuit_assembler
+* electric_sieve
+* attractor
+* large_chemical_reactor
+* chemical_dehydrator
+* chemical_plant
+* large_mixer
+* blast_alloy
+* large_forge_hammer
+* simple_ore_washer
+* nuclear_reactor
+* decay_chamber
+* nuclear_breeder
+`
