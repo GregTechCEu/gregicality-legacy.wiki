@@ -21,3 +21,7 @@ Here are the recipe maps that this mod registers:
 * nuclear_reactor
 * decay_chamber
 * nuclear_breeder
+
+There are also 2 fuel recipe maps added:
+* rocket_fuel
+* naquadah_reactor
