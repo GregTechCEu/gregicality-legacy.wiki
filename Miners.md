@@ -17,4 +17,4 @@ When Cryotheum is consumed the temperature is lowered by 1% of the fluid consume
 
 The Void Miner has a maximum temperature which is configurable by config which by default is 9000. If this value is exceeded the Void Miner will overheat and shut down until it reaches a temperature of 0. At all times the temperature is decreased by 1 per tick.
 
-When the Void Miner has consumed Pyrotheum it will randomly select any 10 ores with an amount depending on the temperature. The temperature is divided by 1000 and floored, this number is then squared. A random number is then selected between 0 and that number. This is the amount of each ore type the Void Miner will output.
+If the Void Miner's temperature is over 1000 and it has consumed Pyrotheum it will randomly select any 10 ores with an amount depending on the temperature. The temperature is divided by 1000 and floored, this number is then squared. A random number is then selected between 0 and that number. This is the amount of each ore type the Void Miner will output.
