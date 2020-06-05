@@ -13,7 +13,7 @@ The Void Miner is a lategame miner which produces an extremely large amount of o
 
 When draining Pyrotheum the temperature is raised by 1% of the amount of fluid consumed and increases the amount of fluid consumed next second by 2%. 
 
-When Cryotheum is consumed the temperature is lowered by 1% of the fluid consumed and decreases the the amount fluid consumed next second by 2%. 
+When Cryotheum is consumed the temperature is lowered by 1% of the fluid consumed and decreases the amount fluid consumed next second by 2%. 
 
 The Void Miner has a maximum temperature which is configurable by config which by default is 9000. If this value is exceeded the Void Miner will overheat and shut down until it reaches a temperature of 0. At all times the temperature is decreased by 1 per tick.
 
