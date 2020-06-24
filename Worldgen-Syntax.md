@@ -1,8 +1,8 @@
 # New worldgen syntax for dense ore 
 
 New generation type `"type": "ga_simple"`<br/>
-New value `"value": "ore:poorPreciousMetal"`<br/>
-Ore can be `poor`, `rich`, `pure` and empty for default ore<br/>
+New value `"value": "ore:poor:precious_metal"`<br/>
+Ore can be `poor:`, `rich:`, `pure:` and empty for default ore<br/>
 
 ## Example for precious vein
 ```json
@@ -33,27 +33,27 @@ Ore can be `poor`, `rich`, `pure` and empty for default ore<br/>
         },
         {
           "weight": 20,
-          "value": "ore:poorPreciousMetal"
+          "value": "ore:poor:precious_metal"
         },
         {
           "weight": 50,
-          "value": "ore:PreciousMetal"
+          "value": "ore:precious_metal"
         },
         {
           "weight": 10,
-          "value": "ore:richPreciousMetal"
+          "value": "ore:rich:precious_metal"
         },
         {
           "weight": 5,
-          "value": "ore:purePreciousMetal"
+          "value": "ore:pure:precious_metal"
         },
         {
           "weight": 10,
-          "value": "ore:poorGold"
+          "value": "ore:poor:gold"
         },
         {
           "weight": 5,
-          "value": "ore:Gold"
+          "value": "ore:gold"
         }
       ]
     }
