@@ -93,10 +93,11 @@ import mods.gtadditions.recipe.Utils;
 mods.gtadditions.recipe.Utils.registerStoneType("net.minecraft.init.Blocks", "DIAMOND_BLOCK", 14, "pickaxe", "diamond_block");
 ```
 
-The method `registerStoneType` takes 5 inputs, the name of the class where the block is declared, the name of the field, the ID of the stone type in the stonetype registry, the tool and the internal name of the stone type.
+The method `registerStoneType(String className, String fieldName, int id, String tool, String name)` takes 5 inputs, the name of the class where the block is declared, the name of the field, the ID of the stone type in the stonetype registry, the tool and the internal name of the stone type.
 
 This is a fairly advanced method and if you need any help ask hjae#7876 in the Gregicality discord. If you were to register a stone type and at some point remove it this **WILL CORRUPT** your world. Finding the class where the block is declared isn't that complicated in most cases. I will give two examples.
 
 In the code example I am using the Diamond Block as the base and it is declared in the Minecraft sourcefile Blocks.java. If we look at the source of it we see that it is packaged under `net.minecraft.init`
 ![](https://i.imgur.com/MHscURr.png)
-This means that the final name of the class will be `net.minecraft.init.Blocks`. If we scroll down in this file and look for where the Diamond Block is declared we find ![](https://i.imgur.com/X2ywg8m.png)
+This means that the final name of the class will be `net.minecraft.init.Blocks`. If we scroll down in this file and look for where the Diamond Block is declared we find
+ ![](https://i.imgur.com/X2ywg8m.png)
