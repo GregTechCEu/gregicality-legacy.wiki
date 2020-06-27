@@ -122,3 +122,7 @@ From this we see that `erebus.ModBlocks` is our class name. Next we locate where
 ![](https://i.imgur.com/pDm8tZU.png)
 
 From this we can see that our field name is `UMBERSTONE`.
+
+Next we have to find the texture to be able to allow GTCE code to use it to make ores. Hopefully I'll be able to find a consistent way of finding the texture but for now this will have to do. Block textures should always be located in `resources\assets\modname\textures\blocks\`. In this case we find the file at
+
+![](https://i.imgur.com/ysUZqtR.png)
