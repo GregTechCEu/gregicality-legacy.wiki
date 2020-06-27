@@ -42,6 +42,37 @@ val extruder = mods.gregtech.recipe.RecipeMap.getByName("extruder");
 mods.gtadditions.recipe.Utils.removeRecipeByOutput(extruder, [<gregtech:meta_item_1:14033> * 2], [], true);
 ```
 
+## Large Machine recipe
+Some Large machine have there own RecipeMap because of reasons.<br/>
+
+Large RecipeMap:
+* LARGE_CHEMICAL_RECIPES (large_chemical_reactor)
+* LARGE_MIXER_RECIPES (large_mixer)
+* LARGE_FORGE_HAMMER_RECIPES (large_forge_hammer)
+
+```
+import mods.gregtech.recipe.RecipeMap;
+import mods.gtadditions.recipe.LargeRecipeMap;
+
+val largemixer = RecipeMap.getByName("large_mixer");
+```
+
+LargeRecipeMap is exactly the same as default RecipeMap from GTCE. The only things is a new method called `dupeForSmall()`, it will duplicate large recipe for small machine (that will avoid you to create 2 recipes one for small machine, one for large machine). **Keep in mind: you can only duplicate recipe if and only if the recipe is compatible with small recipe**.<br/>
+For example, large mixer has 9 item slots instead of 4 from small mixer, so, a duplicate recipe with more than 4 items will crash your file.
+
+```
+largemixer.recipeBuilder()
+.inputs([<ore:dustTin>, <ore:dustIron>])
+.outputs(<ore:dustTinAlloy>.firstItem * 2)
+.duration(200)
+.EUt(8)
+.dupeForSmall()
+.buildAndRegister();
+
+```
+
+
+
 ## Add mystical flower 
 ```
 #loader gregtech
