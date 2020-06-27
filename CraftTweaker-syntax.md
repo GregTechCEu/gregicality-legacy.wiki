@@ -99,3 +99,4 @@ This is a fairly advanced method and if you need any help ask hjae#7876 in the G
 
 In the code example I am using the Diamond Block as the base and it is declared in the Minecraft sourcefile Blocks.java. If we look at the source of it we see that it is packaged under `net.minecraft.init`
 ![](https://i.imgur.com/MHscURr.png)
+This means that the final name of the class will be `net.minecraft.init.Blocks`. If we scroll down in this file and look for where the Diamond Block is declared we find ![](https://i.imgur.com/X2ywg8m.png)
