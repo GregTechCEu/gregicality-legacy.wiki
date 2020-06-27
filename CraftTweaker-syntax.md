@@ -85,7 +85,7 @@ conductiveIron.addFlags(["GENERATE_PLATE","GENERATE_GEAR"]);
 Crop.addCrop(conductiveIron, 4);
 ```
 
-## Add custom stone type
+## Adding custom stone types
 
 ```#loader gregtech
 import mods.gtadditions.recipe.Utils;
@@ -112,3 +112,13 @@ The tool string can be "pickaxe", "shovel" etc. I'm not entirely sure the exact 
 The internal name isn't that important and really it's most important use is that the texture you want to use has to named whatever you put in. In my example my texture was called `diamond_block.png`. This file has to be located in `resources\gtadditions\blocks`.
 
 ### Another example
+
+For example if I wanted to add the block Umberstone added by the Erebus mod as a stone type I would locate the Erebus [source](https://github.com/vadis365/TheErebus), then locate the [class](https://github.com/vadis365/TheErebus/blob/mc1.12/src/main/java/erebus/ModBlocks.java) where the blocks are registered, in most cases it should be called something along the lines of ModBlocks. Next, we look at the source and find the class name
+
+![](https://i.imgur.com/Jjkpqpo.png)
+
+From this we see that `erebus.ModBlocks` is our class name. Next we locate where the Umberstone block is defined.
+
+![](https://i.imgur.com/pDm8tZU.png)
+
+From this we can see that our field name is `UMBERSTONE`.
