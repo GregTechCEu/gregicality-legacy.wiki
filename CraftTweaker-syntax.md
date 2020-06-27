@@ -110,3 +110,5 @@ The available IDs for stone types are 14-127. 0-13 are taken by GTCE and the int
 The tool string can be "pickaxe", "shovel" etc. I'm not entirely sure the exact range of the tools that you're able to put there but "pickaxe" and "shovel" should cover pretty much every need. If you have any questions about this again contact hjae#7876 in the Gregicality discord.
 
 The internal name isn't that important and really it's most important use is that the texture you want to use has to named whatever you put in. In my example my texture was called `diamond_block.png`. This file has to be located in `resources\gtadditions\blocks`.
+
+### Another example
