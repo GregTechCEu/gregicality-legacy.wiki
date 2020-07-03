@@ -28,6 +28,8 @@ There are also 2 fuel recipe maps added:
 
 As we can see only a few of the large machines currently have their own individual recipe maps. These can be used to register recipes that can not be processed in a singleblock variant of the machine.
 
+### Remove recipe by output
+
 This mod also adds a method to remove all recipes from a specific recipe map by outputs. It can be accessed via `mods.gtadditions.recipe.Utils.removeRecipeByOutput(RecipeMap recipeMap, IItemStack[] outputs, ILiquidStack[] fluidOutputs, boolean useAmounts)`
 
 Putting useAmounts to false will ignore the amounts of the item- and fluidstacks used as parameters and match all recipes without respect to the amounts.
