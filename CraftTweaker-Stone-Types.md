@@ -1,3 +1,5 @@
+# **NOT YET IMPLEMENTED**
+
 ## Adding custom stone types
 
 ```#loader gregtech
