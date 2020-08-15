@@ -22,7 +22,7 @@ https://github.com/Gregicality/gregicality/blob/master/docs/nuclear%20reactor/ho
 In my case, I take Steam.  
 The tooltip says `Hot coolant Temperature` that mean, The Reactor need to be at this temperature to transform coolant into hot coolant.  
 
-Then I want to Start the Reactor
+Then I want to Start the Reactor  
 ![](https://github.com/Gregicality/gregicality/blob/master/docs/nuclear%20reactor/under.jpg?raw=true)  
 I regulate the coolant input to the Reactor just under the heat produce.  
 Here I regulate to 21 buckets/ sec. The Reactor will reduce 1C of Heat with 1Bucket of coolant.  
