@@ -15,7 +15,7 @@ First I choose a recipe:
 In this recipe, its a LV recipe, takes 500 sec and the most important part, it produces 22C of heat.  
 
 
-Next, I choose Coolant
+Next, I choose Coolant  
 ![](https://github.com/Gregicality/gregicality/blob/master/docs/nuclear%20reactor/hot%20coolant%20recipe.jpg?raw=true)  
 In my case, I take Steam.  
 The tooltip says `Hot coolant Temperature` which means, The Reactor needs to be at this temperature to transform coolant into hot coolant.  
