@@ -27,7 +27,7 @@ Here I regulate to 22 buckets/ sec.
 Now I put my fuel in it.  
 ![](https://github.com/Gregicality/gregicality/blob/master/docs/nuclear%20reactor/start.jpg?raw=true)
 
-The reactor is now running
+The reactor is now running  
 ![](https://github.com/Gregicality/gregicality/blob/master/docs/nuclear%20reactor/produce.jpg?raw=true)  
 * heat produce: Recipe produces 22C
 * Additional temperature: will see later
