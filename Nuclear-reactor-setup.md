@@ -16,7 +16,7 @@ In this recipe, its a LV recipe, takes 500 sec and the most important part, it p
 
 
 Next, I choose Coolant
-https://github.com/Gregicality/gregicality/blob/master/docs/nuclear%20reactor/hot%20coolant%20recipe.jpg?raw=true  
+![](https://github.com/Gregicality/gregicality/blob/master/docs/nuclear%20reactor/hot%20coolant%20recipe.jpg?raw=true)  
 In my case, I take Steam.  
 The tooltip says `Hot coolant Temperature` which means, The Reactor needs to be at this temperature to transform coolant into hot coolant.  
 
@@ -26,7 +26,16 @@ I regulate the coolant input to the Reactor with the amount write `coolant Neede
 Here I regulate to 22 buckets/ sec.  
 
 Now I put my fuel in it.  
-![](https://github.com/Gregicality/gregicality/blob/master/docs/nuclear%20reactor/start.jpg?raw=true)  
+![](https://github.com/Gregicality/gregicality/blob/master/docs/nuclear%20reactor/start.jpg?raw=true)
+
+The reactor is now running
+![](https://github.com/Gregicality/gregicality/blob/master/docs/nuclear%20reactor/produce.jpg?raw=true)  
+* heat produce: Recipe produces 22C
+* Additional temperature: will see later
+* Coolant needed: you should regulate the fluid pump to that number, if it is lower, the reactor will not run, if it is higher it will overclock.
+* Coolant ration: its the ration to compute the overclock
+
+# Additional temperature
 
 # Overclock
 The Reactor will not overclock with energy input hatches.
