@@ -36,6 +36,19 @@ The reactor is now running
 
 # Additional temperature
 
+The core block inside the reactor add more temperature to the current recipe.
+* thorium: 0C
+* uranium: 2C
+* Plutonium: 10C
+* Americium: 15C
+* Curium: 25C
+* Berkelium: 35C
+* Californium: 50C
+* Einsteinium: 75C
+* Fermium: 100C
+* Mendelevium: 200C
+You can mixup the core block
+
 # Overclock
 The Reactor will not overclock with energy input hatches.
 In the late-game, you will need more nuclear components. So to speed up the recipe, you can add more coolant, each `coolant ratio` added in surplus of `coolant needed` will speed up the recipe by 1 sec and produce more hot coolant. Keep in mind, the reactor is a close loop you will never lose coolant.
