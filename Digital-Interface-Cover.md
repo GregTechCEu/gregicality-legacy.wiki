@@ -1,5 +1,7 @@
 `Digital Interfac Cover` is a new cover, hereinafter referred to as the `DIC`
 
+![](https://user-images.githubusercontent.com/18493855/107398096-42ec7500-6b3a-11eb-8c26-b708ae183c3d.png)
+
 ## How to use it?
 
 
