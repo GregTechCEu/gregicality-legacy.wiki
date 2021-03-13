@@ -10,7 +10,7 @@ You can build the central monitor screen from 3×2 to 14×9 (width × height). T
 Energy Consumption: 50 EU/s for each screen.
 
 ## How to use it?
-1. The back of `Central Monitor` can be connected to cables or wires, which can be connected to the power grid to monitor all the machines being proxied (A `Digital Interface Cover` set with proxy mode is placed at the connecting side between the machine and the wire. ).
+1. The back of `Central Monitor` can be connected to cables or wires, which can be connected to the power grid to monitor all the machines being proxied (A [Digital Interface Cover](https://github.com/Gregicality/gregicality/wiki/Digital-Interface-Cover) set with proxy mode is placed at the connecting side between the machine and the wire. ).
 2. Right click the `Central Monitor` or screwdriver right click the `Monitor Screen` to open GUI. (Make sure enough energy)
 3. I'm sure you know what to do....
 
