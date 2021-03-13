@@ -5,7 +5,7 @@
 ## How to build it?
 In order to build it, you need a `Central monitor`, several `Monitor Screen`, several `Steel Metal Casing`, and at least one `Energy Input Hatch`.
 
-You can build the central monitor screen from 3×2 to 14×9 (width × height). The default build height is 3, and you can adjust the screen height in the GUI before the structure formed.
+You can build the central monitor screen from 3×2 to 14×9 (width × height). The default build height is 3, and you can adjust the screen height in the GUI before the structure formed. (Check out the JEI XD)
 
 Energy Consumption: 50 EU/s for each screen.
 
