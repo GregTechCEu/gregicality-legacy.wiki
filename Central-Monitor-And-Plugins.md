@@ -17,4 +17,5 @@ Put the plugin into the plugin slot to use it.
 Although currently only text plugins are available, more plugins will be added in the future (e.g., online images, nuclear monitoring, RF monitoring, etc.)
 
 For more details: [PR](https://github.com/Gregicality/gregicality/pull/362)
+
 Video of a snapshot version: [Video](https://www.youtube.com/watch?v=tRoMkfx4MRg&ab_channel=KilaBashLiang)
