@@ -1,5 +1,7 @@
 # `Central Monitor` is a multi machine for visualization.
 
+![](https://user-images.githubusercontent.com/18493855/107856228-c1f6eb80-6e61-11eb-8098-454ea7133ca1.png)
+
 ## How to build it?
 In order to build it, you need a `Central monitor`, several `Monitor Screen`, several `Steel Metal Casing`, and at least one `Energy Input Hatch`.
 
