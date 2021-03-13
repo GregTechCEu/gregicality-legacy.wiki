@@ -1,4 +1,4 @@
-# `Digital Interfac Cover` is a new cover, hereinafter referred to as the `DIC`
+`Digital Interfac Cover` is a new cover, hereinafter referred to as the `DIC`
 
 ## How to use it?
 
