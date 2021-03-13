@@ -62,7 +62,7 @@ import mods.gtadditions.recipe.LargeRecipeMap;
 import mods.gtadditions.recipe.GARecipeMaps;
 
 val largemixer = LargeRecipeMap.getByName("large_mixer");
-val largemixer = LargeRecipeMap.of(GARecipeMaps.LARGE_MIXER_RECIPES;);
+val largemixer = LargeRecipeMap.of(GARecipeMaps.LARGE_MIXER_RECIPES);
 ```
 Both examples are the same result. However the second way is preferred.
 
