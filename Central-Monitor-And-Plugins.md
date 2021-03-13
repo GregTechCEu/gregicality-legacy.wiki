@@ -12,7 +12,7 @@ Energy Consumption: 50 EU/s for each screen.
 ## How to use it?
 1. The back of `Central Monitor` can be connected to cables or wires, which can be connected to the power grid to monitor all the machines being proxied (A [Digital Interface Cover](https://github.com/Gregicality/gregicality/wiki/Digital-Interface-Cover) set with proxy mode is placed at the connecting side between the machine and the wire. ).
 2. Right click the `Central Monitor` or screwdriver right click the `Monitor Screen` to open GUI. (Make sure enough energy)
-3. I'm sure you know what to do....
+3. You can do a lot of things other than monitor (screen interaction, open GUI, transfer items and fluids......). Im sure you can find these features....
 
 ## How to use Plugins?
 Put the plugin into the plugin slot to use it.
