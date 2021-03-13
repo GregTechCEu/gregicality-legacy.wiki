@@ -4,11 +4,11 @@ You can place it at any side of machines, including the front side. It will auto
 Using the Screwdriver right click the `DIC` to open GUI.
 
 There are five modes supported: Fluid, Item, Energy, Machine, and Proxy
-`Fluid Mode`: monitor and interact(fill or drain) with fluids.
-`Item Mode`: monitor and interact(fill or extract) with items.
-`Energy Mode`: monitor the Energy usage. (monitoring energy stored, input and output per second)
-`Machine Mode`: monitor and interact (stop or active) with workable machines. (low power, is working, working progress, isActive)
-`Proxy Mode`: should be used with Central Monitor.
+* `Fluid Mode`: monitor and interact(fill or drain) with fluids.
+* `Item Mode`: monitor and interact(fill or extract) with items.
+* `Energy Mode`: monitor the Energy usage. (monitoring energy stored, input and output per second)
+* `Machine Mode`: monitor and interact (stop or active) with workable machines. (low power, is working, working progress, isActive)
+* `Proxy Mode`: should be used with Central Monitor.
 
 In addition to the GUI, you can interact with `DIC` directly by hand.Try exploring on your own
 
