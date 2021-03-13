@@ -14,7 +14,7 @@ There are five modes supported: Fluid, Item, Energy, Machine, and Proxy
 * `Item Mode`: monitor and interact(fill or extract) with items.
 * `Energy Mode`: monitor the Energy usage. (monitoring energy stored, input and output per second)
 * `Machine Mode`: monitor and interact (stop or active) with workable machines. (low power, is working, working progress, isActive)
-* `Proxy Mode`: should be used with Central Monitor.
+* `Proxy Mode`: should be used with [Central Monitor](https://github.com/Gregicality/gregicality/wiki/Central-Monitor-And-Plugins).
 
 In addition to the GUI, you can interact with `DIC` directly by hand.Try exploring on your own
 
