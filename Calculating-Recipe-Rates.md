@@ -3,7 +3,7 @@ This wiki entry details how to calculate the effective speed of a recipe at a sp
 ## Recipe Duration
 Recipe duration is calculated using the following equation:
 
-![\Large\mbox{dur}_{f}=\frac{\mbox{dur}_{base}\times\mbox{dur}_{mult}}{\mbox{oc}_{const}^{\mbox{v}_{diff}}}](https://latex.codecogs.com/gif.latex?\Large\mbox{dur}_{f}=\frac{\mbox{dur}_{base}\times\mbox{dur}_{mult}}{\mbox{oc}_{const}^{\mbox{v}_{diff}}})
+![\Large\mbox{dur}_{f}=\frac{\mbox{dur}_{base}\times\mbox{dur}_{mult}}{\mbox{oc}_{const}^{\mbox{v}_{diff}}}](https://i.imgur.com/VDmkZ63.png)
 
 1. **dur f** is the final recipe duration in *seconds*.
 2. **dur base** is the recipe's base duration in *seconds*.
@@ -14,7 +14,7 @@ Recipe duration is calculated using the following equation:
 ## Recipes Per Second
 After calculating the time the recipe takes, you can find the amount of recipes per second with this second equation:
 
-![\Large\frac{\mbox{recipes}}{\mbox{s}}=\frac{\mbox{n}_{parallel}}{\mbox{dur}_f}](https://latex.codecogs.com/gif.latex?\Large\frac{\mbox{recipes}}{\mbox{s}}=\frac{\mbox{n}_{parallel}}{\mbox{dur}_f})
+![\Large\frac{\mbox{recipes}}{\mbox{s}}=\frac{\mbox{n}_{parallel}}{\mbox{dur}_f}](https://i.imgur.com/3yYmxtz.png)
 
 1. **n parallel** is the number of parallel recipes to be run. 
     1. For standard large machines, you can multiply the amount of parallel recipes per tier by **V diff**. 
